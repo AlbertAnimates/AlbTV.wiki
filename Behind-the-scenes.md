@@ -14,6 +14,3 @@ Every line, commit, photo, and release of AlbTV was made on a phone — includin
 AlbTV's release tags tell their own story:
 `Idktag → Jwsjsjsj → Gvggv → Aaaaaa → 5mjhtny4j4yj5mjhtny4j4yj5uj → Tag → 0.3.0`
 ...chaos slowly becoming order.
-
-## Built by a twelve-year-old
-AlbTV was started and shipped by a 12-year-old who, a day earlier, had only ever coded a number counter "for lol." From a counter to a self-validating bilingual television service in one afternoon — proof that you don't need to feel "ready" (or "good at coding") to build something real.
